@@ -80,3 +80,6 @@ console.log("Status: " + myStatus);
 console.log("Available tables:" + myTablesOpen);
 
 console.log("Updated Report" + "\n" + "Today's special: " + mySpecialThu + "\n" + "Status: " + myStatus + "\n" + "Available tables:" + myTablesOpen);
+
+
+// variable is like a container with items inside
